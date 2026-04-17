@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Destinos</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header-destinos">
+           <h1>Destinos soñados</h1>
+           <p>Explorando el mundo, un pais a la vez</p>
+           <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre mi</a>
+
+           </nav>
+        </header>
+        <main>
+       <section id="lista-desplegable">
+        <div class="titulo-lista-desp">
+    <h2>Explora mis destinos favoritos</h2>
+    <p>Haz clic en cada país para ver más información e imágenes.</p>
+    </div>
+    <details>
+        <summary>Italia - La cuna del arte</summary>
+        <article class="contenido-desplegable">
+            <p>Italia representa para mí el equilibrio perfecto entre historia, arte y gastronomía. Mi gran interés por este país nace de su legado arquitectónico; me parece increíble que estructuras como el Coliseo Romano o el Panteón sigan en pie después de milenios. Mi plan ideal sería empezar en Roma para entender el Imperio, seguir hacia Florencia para apreciar el arte renacentista de Miguel Ángel y terminar en Venecia recorriendo sus canales. Es un destino que considero obligatorio para cualquier persona que quiera entender las raíces de nuestra cultura occidental.</p>
+            <img src="R.jpg" alt="Coliseo Romano" style="width:100%; max-width:500px; border-radius:10px;">
+        </article>
+    </details>
+
+    <details>
+        <summary>Francia - El país del romance</summary>
+        <article class="contenido-desplegable">
+            <p>Aunque la mayoría sueña con la Torre Eiffel, mi interés por Francia se extiende a su increíble diversidad. Me gustaría explorar la Riviera Francesa y sus paisajes costeros, pero también los castillos del Valle del Loira, que parecen sacados de un cuento de hadas. Francia es un referente mundial en moda y diseño, algo que como estudiante de tecnología también valoro, ya que cuidan la estética en cada detalle. Es el lugar donde me gustaría perderme en sus museos, especialmente el Louvre, para ver de cerca la evolución del arte mundial.</p>
+            <img src="francia-1-930x620.jpg" alt="Torre Eiffel" style="width:100%; max-width:500px; border-radius:10px;">
+        </article>
+    </details>
+
+    <details>
+        <summary>Japón - Tradición y Futuro</summary>
+        <article class="contenido-desplegable">
+            <p>Lo que más me impresiona de Japón es su dualidad. Es un país que lidera la innovación tecnológica a nivel global con sus trenes bala y ciudades futuristas como Tokio, pero que al mismo tiempo mantiene un respeto sagrado por el silencio y la tradición en sus templos de Kioto. Me apasiona su disciplina y la filosofía del 'Kaizen' (mejora continua). Mi sueño es vivir la experiencia de cruzar el famoso paso de Shibuya y, al día siguiente, encontrar la paz en un jardín de rocas zen o viendo el amanecer desde las faldas del Monte Fuji.</p>
+            <img src="R (1).jpg" alt="Monte Fuji" style="width:100%; max-width:500px; border-radius:10px;">
+        </article>
+    </details>
+
+    <details>
+        <summary>Corea - Cultura Vibrante</summary>
+        <article class="contenido-desplegable">
+            <p>Corea del Sur se ha posicionado como uno de mis destinos favoritos debido a su explosión cultural y tecnológica. Me interesa mucho ver cómo han logrado digitalizar casi cada aspecto de su vida cotidiana sin perder sus costumbres antiguas. Me encantaría visitar el Palacio Gyeongbokgung vestido con el traje tradicional (Hanbok) y luego pasar a la modernidad de los barrios de Gangnam o Hongdae. Además, la gastronomía coreana y su enfoque en la tecnología de consumo son aspectos que, como alguien del área de IT, me resultan fascinantes de estudiar de cerca.</p>
+            <img src="28.jpg" alt="Palacio Gyeongbokgung" style="width:100%; max-width:500px; border-radius:10px;">
+        </article>
+    </details>
+
+    <details>
+        <summary>Puerto Rico - La Isla del Encanto</summary>
+        <article class="contenido-desplegable">
+            <p>Puerto Rico es el destino que siento más cercano, no solo por la ubicación geográfica, sino por el calor de su gente y su cultura vibrante. Lo que más me atrae es el Viejo San Juan, con sus calles de adoquines azules y sus fortificaciones como el Castillo San Felipe del Morro, que cuentan siglos de batallas y resistencia. Pero también me interesa su lado natural: explorar el bosque tropical El Yunque y ver sus bahías bioluminiscentes. Es una isla que lo tiene todo: historia colonial, paisajes paradisíacos y una energía que no se encuentra en otro lugar del mundo.</p>
+            <img src="empty-beaches-true-peace.jpg" alt="Castillo San Felipe del Morro" style="width:100%; max-width:500px; border-radius:10px;">
+        </article>
+    </details>
+
+</section>
+        <hr>
+
+        <section id="feedback">
+            <article>
+                <h3>¿Cuál es tu favorito?</h3>
+                <form action="#">
+                    <label for="encuesta">Vota por el que más te guste:</label><br>
+                    
+                    <select id="encuesta" name="encuesta">
+                        <option value="italia">Italia</option>
+                        <option value="francia">Francia</option>
+                        <option value="japon">Japón</option>
+                        <option value="corea">Corea</option>
+                        <option value="puerto-rico">Puerto Rico</option>
+                    </select><br><br>
+
+                    <label for="comentario">¿Qué es lo que más te atrae de ese lugar?</label><br>
+                    <textarea id="comentario" name="comentario" rows="3" placeholder="Escribe aquí..."></textarea><br><br>
+
+                    <button type="submit" class="btn-enviar">Enviar respuesta</button>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Paola Esmeralda #4  </p>
+    </footer>
+    </body>
+    
+</html> 

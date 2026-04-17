@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lugares que quiero visitar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header class="header-principal">
+        <h1>Lugares que quiero visitar</h1>
+        <p>Un poco sobre los destinos que sueño conocer</p>
+
+        
+    <nav class="navegacion">
+         <a href="destinos.html">Destinos</a>
+        <a href="sobre-mi.html">Sobre mí</a>    
+    </nav>
+    </header> 
+
+    <main>
+
+        <section id="inicio">
+         
+            <article>
+            <p id="saludo-dinamico"></p>
+            <h3>¿Por qué esta página?</h3>
+          <p>Desde que tengo memoria, siempre he tenido la curiosidad de saber qué hay más allá de lo que veo a diario.Esta página nació de mi gran sueño de viajar por el mundo, no solo para tomar fotos, sino para vivir experiencias reales.</p>
+          
+        <p>
+            Me encantaría conocer diferentes culturas de cerca, probar sabores nuevos y, sobre todo, expandir mi visión 
+            en todos los aspectos. Creo que cada lugar tiene una historia que contar, y aquí quiero empezar a escribir la mía, 
+            aunque por ahora sea de forma digital, planeando los destinos que algún día voy a pisar.
+        </p>
+         </article>
+         
+            
+        </section>
+    </main>
+
+  
+    <footer>
+        <p>© 2026 - Paola Esmeralda #4</p>
+    </footer>
+
+</body>
+<script>
+
+    function saludarUsuario() {
+        const fecha = new Date();
+        const hora = fecha.getHours();
+        let mensaje = "";
+
+        if (hora >= 6 && hora < 12) {
+            mensaje = "¡Buenos días! Gracias por visitar mi pagina sobre los lugares que sueño con conocer.";
+        } else if (hora >= 12 && hora < 19) {
+            mensaje = "¡Buenas tardes! Espero que estos destinos te gusten tanto como a mi";
+        } else {
+            mensaje = "¡Buenas noches! Los sueños de viajar empiezan aquí.";
+        }
+
+        const elementoSaludo = document.getElementById("saludo-dinamico");
+        if (elementoSaludo) {
+            elementoSaludo.textContent = mensaje;
+            elementoSaludo.style.fontWeight = "bold";
+            elementoSaludo.style.color = "#d26c6c"; 
+        }
+    }
+    window.onload = saludarUsuario;
+</script>
+</html>
